@@ -1,37 +1,35 @@
 1
-00:00:00,000 --> 00:00:04,000
-Antes de moverte en casa,
-revisá el espacio.
+00:00:00,000 --> 00:00:03,800
+Antes de elegir una botella
+para entrenar, mirá más que el diseño.
 
 2
-00:00:04,000 --> 00:00:06,000
-¿El piso está seco?
+00:00:03,800 --> 00:00:07,500
+¿La tapa cierra bien?
+¿Podés abrirla sin complicarte?
 
 3
-00:00:06,000 --> 00:00:10,000
-¿Hay cables, bolsos u objetos
-en el recorrido?
+00:00:07,500 --> 00:00:12,000
+¿La abertura permite limpiarla
+con facilidad?
 
 4
-00:00:10,000 --> 00:00:13,000
-Retiralos y despejá el área.
+00:00:12,000 --> 00:00:17,500
+Revisá las indicaciones del fabricante
+sobre materiales y lavado.
 
 5
-00:00:13,000 --> 00:00:17,500
-Buscá buena luz y lugar
-para moverte sin chocar.
+00:00:17,500 --> 00:00:22,500
+Comprobá que entre
+en tu bolso o portabotella.
 
 6
-00:00:17,500 --> 00:00:21,000
-Dejá el agua cerca,
-pero fuera del paso.
+00:00:22,500 --> 00:00:27,000
+Elegí una capacidad práctica
+para la salida que tenés.
 
 7
-00:00:21,000 --> 00:00:26,000
-Si hay mascotas u otras personas,
-que no crucen el espacio.
+00:00:27,000 --> 00:00:30,000
+No copies la de otra persona.
+Guardá esta lista para comparar.
 
-8
-00:00:26,000 --> 00:00:30,000
-Despejar el entorno ayuda.
-Guardá esta lista.
