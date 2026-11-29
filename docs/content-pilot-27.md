@@ -1,75 +1,70 @@
-# Piloto 27 — Antes de moverte, despejá el espacio
+# Piloto 27 — Qué revisar antes de elegir una botella para entrenar
 
 > Estado: guion y subtítulos provisionales listos para revisión manual; no se generó video ni audio.
-> Formato: TikTok / Instagram Reels / YouTube Shorts · vertical 9:16 · 28–30 s · español rioplatense.
+> Formato: TikTok / Instagram Reels / YouTube Shorts · vertical 9:16 · objetivo 28–30 s · español rioplatense.
 > Producción: faceless con objetos y acciones reales; sin rostro, avatar ni mascota obligatoria.
-> Guardrails: preparación del entorno, no prescripción de ejercicio ni garantía de seguridad o resultados.
+> Guardrails: criterios generales de compra; no recomendar marcas, materiales específicos ni cantidades de hidratación individuales.
 
 ## Objetivo editorial
 
-Presentar un chequeo visual sencillo del lugar antes de una pausa de movimiento en casa: piso seco, recorrido despejado, buena iluminación, espacio suficiente y objetos/agua ubicados fuera del paso. El mensaje organiza el entorno; no promete eliminar todos los riesgos ni reemplaza instrucciones profesionales.
+Ayudar a comparar una botella reutilizable según aspectos prácticos: cierre, apertura, facilidad de limpieza, indicaciones del fabricante, transporte y capacidad adecuada al uso previsto. No recomendar una marca ni sugerir una cantidad de líquido que cada persona deba consumir.
 
 ## Ganchos alternativos
 
-1. «Antes de empezar, despejá el espacio.» (recomendado)
-2. «Tu primer paso puede ser ordenar el entorno.»
-3. «¿Tenés un lugar libre para moverte en casa?»
+1. «Antes de elegir una botella para entrenar, mirá más que el diseño.» (recomendado)
+2. «Una botella práctica se elige por algo más que el color.»
+3. «¿Qué conviene revisar antes de llevar una botella al gym?»
 
 ## Guion por escenas
 
 | Tiempo | Visual faceless con acción continua | Voz en off | Texto en pantalla |
 |---|---|---|---|
-| 0–4 s | Plano general vertical de un rincón de casa. Se ven, sin exagerar, un bolso y un cable cerca del recorrido. Una mano entra en cuadro y señala el área. | «Antes de moverte en casa, revisá el espacio.» | ANTES DE EMPEZAR, DESPEJÁ EL ESPACIO |
-| 4–6 s | Primer plano del suelo; la mano comprueba que esté seco, sin mostrar una caída ni una situación de riesgo. | «¿El piso está seco?» | 1 · PISO SECO |
-| 6–10 s | Tracking bajo que recorre un cable, un bolso y objetos pequeños fuera de lugar. | «¿Hay cables, bolsos u objetos en el recorrido?» | 2 · RECORRIDO LIBRE |
-| 10–13 s | La mano retira los objetos y los deja junto a una pared, fuera del área despejada. | «Retiralos y despejá el área.» | RETIRÁ LOS OBSTÁCULOS |
-| 13–17,5 s | Se abre una cortina y se enciende una luz; la cámara muestra el espacio disponible sin enseñar ejercicios. | «Buscá buena luz y lugar para moverte sin chocar.» | 3 · LUZ Y ESPACIO |
-| 17,5–21 s | Una botella de agua se coloca en una mesa lateral, fuera del recorrido. | «Dejá el agua cerca, pero fuera del paso.» | 4 · AGUA FUERA DEL PASO |
-| 21–26 s | Plano del acceso al área; la mano retira un juguete del paso y comprueba que el recorrido quede libre. No mostrar personas ni animales en movimiento. | «Si hay mascotas u otras personas, que no crucen el espacio.» | 5 · ÁREA DESPEJADA |
-| 26–30 s | Plano cenital del espacio ordenado. Aparecen cuatro checks discretos; la mano cierra una pequeña lista y conecta el movimiento con el plano inicial. | «Despejar el entorno ayuda. Guardá esta lista.» | REVISÁ EL LUGAR · GUARDÁ LA LISTA |
+| 0–3,8 s | Dos botellas neutras, sin marcas, sobre una mesa. La cámara se acerca mientras una mano compara sus tapas. | «Antes de elegir una botella para entrenar, mirá más que el diseño.» | MÁS QUE EL DISEÑO |
+| 3,8–7,5 s | Primer plano de una tapa que se cierra y abre con facilidad; sin hacer una prueba de derrame sobre dispositivos. | «¿La tapa cierra bien? ¿Podés abrirla sin complicarte?» | 1 · CIERRE Y APERTURA |
+| 7,5–12 s | Se muestra la boca de la botella y un cepillo de limpieza adecuado; no se fuerza ninguna pieza. | «¿La abertura permite limpiarla con facilidad?» | 2 · LIMPIEZA |
+| 12–17,5 s | Mano revisa las instrucciones del fabricante en una etiqueta o manual genérico, sin marcas ni datos inventados. | «Revisá las indicaciones del fabricante sobre materiales y lavado.» | 3 · INDICACIONES DEL FABRICANTE |
+| 17,5–22,5 s | La botella se guarda en un bolsillo lateral de una mochila y luego se prueba en un portabotella genérico. | «Comprobá que entre en tu bolso o portabotella.» | 4 · TRANSPORTE |
+| 22,5–27 s | Se comparan dos capacidades distintas junto a una mochila; la mano elige según el uso previsto, sin mostrar cantidades recomendadas. | «Elegí una capacidad que te resulte práctica para la salida que tenés.» | 5 · CAPACIDAD PRÁCTICA |
+| 27–30 s | Plano cenital de una pequeña lista de chequeo junto a la botella elegida. Cierre con la mano guardando la lista. | «No copies la de otra persona. Guardá esta lista para comparar con calma.» | COMPARÁ CON CALMA · GUARDÁ LA LISTA |
 
 ## Voz en off completa
 
-«Antes de moverte en casa, revisá el espacio. ¿El piso está seco? ¿Hay cables, bolsos u objetos en el recorrido? Retiralos y despejá el área. Buscá buena luz y lugar para moverte sin chocar. Dejá el agua cerca, pero fuera del paso. Si hay mascotas u otras personas, que no crucen el espacio. Despejar el entorno ayuda. Guardá esta lista.»
+«Antes de elegir una botella para entrenar, mirá más que el diseño. ¿La tapa cierra bien? ¿Podés abrirla y limpiarla sin complicarte? Revisá las indicaciones del fabricante sobre materiales y lavado. Comprobá que entre en tu bolso o portabotella. Elegí una capacidad que te resulte práctica para la salida que tenés, sin copiar la de otra persona. Guardá esta lista para comparar con calma.»
 
-**Dirección de voz:** español rioplatense natural, tono práctico y tranquilo, ritmo aproximado de 120–130 palabras por minuto. Hacer una pausa breve entre cada comprobación. No acelerar para forzar 30 segundos.
+**Dirección de voz:** español rioplatense natural, tono práctico y tranquilo, aproximadamente 130 palabras por minuto. Hacer pausas breves entre criterios; no acelerar para forzar la duración.
 
 ## Portada, copy y CTA
 
-**Portada:** ANTES DE EMPEZAR, DESPEJÁ EL ESPACIO
+**Portada:** ANTES DE ELEGIR UNA BOTELLA, REVISÁ ESTO
 
-**Copy:** «Antes de hacer lugar para moverte en casa, revisá lo básico: piso seco, recorrido libre, buena luz y espacio suficiente. Dejá el agua y tus cosas fuera del paso. Si hay otras personas o mascotas, evitá que crucen el área mientras la usás. Es un chequeo del entorno, no una garantía de seguridad.»
+**Copy:** «Una botella práctica no se elige solo por el diseño. Revisá el cierre, la apertura, la facilidad de limpieza, las indicaciones del fabricante y si entra donde la vas a llevar. La capacidad depende del uso previsto y de tus preferencias: no copies una recomendación sin contexto. Guardá esta lista para comparar con calma.»
 
-**Pregunta:** «¿Qué suele quedar en el medio cuando querés usar un espacio de casa?»
+**Pregunta:** «¿Qué mirás primero: la tapa, la limpieza o el tamaño?»
 
-**CTA:** «Guardá esta lista y revisá el lugar antes de empezar.»
+**CTA:** «Guardá esta lista antes de elegir.»
 
-**Hashtags:** #MovimientoEnCasa #PausaActiva #EntrenamientoConCriterio #HabitosActivos #AutopilotFitAI
+**Hashtags:** #AccesoriosDeEntrenamiento #OrganizacionDelGym #MovimientoEnCasa #HabitosActivos #AutopilotFitAI
 
 ## Dirección visual y edición
 
-- Grabar en vertical 9:16 en un único ambiente, con luz natural o una lámpara estable.
-- Mostrar solo manos, suelo, cable, bolso, cortina, botella, puerta y área despejada; no mostrar rostros, reflejos ni datos personales.
-- Mantener continuidad espacial: el espectador debe reconocer el mismo recorrido antes y después de ordenarlo.
-- Cortes motivados por acciones cada 2–4 s; evitar slideshow, placas estáticas como escena principal y zoom digital repetitivo.
-- No representar caídas, ejercicios, estiramientos, posturas ni pruebas de equilibrio.
-- No colocar agua, cables u objetos dentro del recorrido una vez terminado el chequeo.
-- Añadir subtítulos en edición, máximo dos líneas, alto contraste y márgenes seguros.
-- No afirmar que el chequeo elimina riesgos o garantiza seguridad.
+- Grabar en vertical 9:16 con luz natural, mesa despejada y una mochila neutra.
+- Usar botellas sin marcas visibles; no comparar productos por precio ni afirmar superioridad de materiales.
+- Mostrar acciones completas: abrir/cerrar, revisar instrucciones, limpiar y guardar en bolso.
+- Mantener continuidad de luz y encuadre; cortes motivados por acciones cada 2–4 s.
+- Añadir títulos y subtítulos en edición; máximo dos líneas, alto contraste y márgenes seguros.
+- No dar recomendaciones de volumen de agua, hidratación, salud o rendimiento.
 - No incluir claims médicos, pérdida de peso, testimonios, logos ajenos, HotLink ni CTA comercial.
-- No incluir CTA al entrenador hasta verificar el acceso/login y la información de consumo de créditos en la ruta pública.
+- No incluir CTA al entrenador hasta verificar el acceso/login y el consumo de créditos en la ruta pública.
 
 ## Checklist de revisión manual
 
 - [ ] Duración final entre 28 y 30 s.
 - [ ] Formato vertical 9:16 y reproducción completa.
-- [ ] El suelo se ve seco y el recorrido termina despejado.
-- [ ] Los objetos y el agua quedan fuera del paso.
-- [ ] La iluminación y el espacio se muestran sin prometer seguridad total.
-- [ ] No aparecen rostros, reflejos, notificaciones ni datos personales.
+- [ ] No aparecen marcas, precios ni datos personales.
+- [ ] Las instrucciones del fabricante se muestran sin inventar especificaciones.
+- [ ] No se prescribe capacidad ni cantidad de líquido.
 - [ ] Voz y subtítulos coinciden palabra por palabra.
-- [ ] Textos legibles, ortografía correcta y márgenes seguros.
-- [ ] No se muestran ejercicios ni se dan prescripciones individuales.
+- [ ] Textos legibles y dentro de márgenes seguros.
 - [ ] La publicación queda pendiente de aprobación humana.
 
 ## Presupuesto y estado
