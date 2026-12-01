@@ -14,7 +14,7 @@
 | Desarrollada | «¿Vas a moverte en casa? Primero, prepará el espacio.» | Organización y entorno | Checklist práctico del lugar antes de una pausa de movimiento | No presentarlo como evaluación completa de seguridad ni garantía |
 | Desarrollada | «No dependas de acordarte: agendá tu próxima pausa.» | Organización de hábitos | Elegir un momento realista, crear un recordatorio simple, preparar elementos y reprogramar si cambia la agenda | No afirmar que un recordatorio garantiza constancia ni convertirlo en obligación |
 | Desarrollada | «Antes de elegir una botella para entrenar, mirá más que el diseño.» | Accesorios y organización | Revisar cierre, apertura, limpieza, indicaciones del fabricante, transporte y capacidad práctica | No recomendar marcas, materiales específicos ni cantidades de hidratación |
-| Media | «¿Qué dejar preparado en el bolso del gym?» | Organización | Lista simple: ropa, agua, toalla y candado si aplica | No sugerir suplementos ni imponer una lista universal |
+| Media | «¿Qué conviene dejar preparado en el bolso del gym?» | Organización | Lista flexible según actividad y reglas del lugar: ropa, calzado, toalla si corresponde, acceso y objetos pequeños | No imponer una lista universal ni mostrar datos personales |
 | Media | «¿Cómo elegir una receta según el tiempo que tenés?» | Organización de comidas | Separar preparación activa, cocción y espera | No prometer resultados nutricionales |
 | Media | «¿Qué significa porción en una receta?» | Lectura de recetas | Distinguir rendimiento total y porciones declaradas | No confundir porción con necesidad individual |
 | Media | «¿Cómo guardar recetas para encontrarlas después?» | Organización | Etiquetas por ingrediente, tiempo y utensilios | No hacer claims nutricionales |
@@ -22,6 +22,8 @@
 | Baja | «¿Qué revisar en una rutina antes de empezar?» | Criterio | Nivel, técnica, adaptaciones, descanso y equipo | No sustituir evaluación profesional |
 
 ## Ideas desarrolladas
+
+- «Qué conviene dejar preparado en el bolso del gym» se desarrolló como piloto 28. Es una lista flexible según actividad y reglas del lugar; no repite el checklist de botella del piloto 27.
 
 - «¿Por qué anotar cómo se sintió una serie?» se desarrolló como piloto 23. La nota es descriptiva; no equivale a una escala RPE/RIR ni determina ajustes de carga.
 - «¿Qué significa RPE en una rutina?» se desarrolló como piloto 20. Mantener la cautela sobre las distintas escalas y no asumir una equivalencia universal entre RPE y RIR.
