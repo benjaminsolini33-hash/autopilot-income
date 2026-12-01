@@ -20,9 +20,9 @@ Ofrecer una lista flexible para preparar el bolso según la actividad y las regl
 | Tiempo | Visual faceless con acción continua | Voz en off | Texto en pantalla |
 |---|---|---|---|
 | 0–3,5 s | Bolso deportivo abierto sobre una superficie limpia; la cámara se acerca mientras una mano busca y no encuentra un objeto. | «¿Salís al gym y siempre terminás buscando algo?» | ¿TE OLVIDÁS ALGO? |
-| 3,5–8 s | Se coloca una muda de ropa doblada y el calzado que se usará, sin marcas visibles. | «Prepará el bolso con una lista corta.» | 1 · ROPA Y CALZADO |
-| 8–13 s | Se agrega una toalla doblada, con una tarjeta neutra que dice “si el lugar la requiere”. | «Revisá la ropa y el calzado que vas a usar.» | 2 · LO QUE VAS A USAR |
-| 13–18 s | Un candado genérico y una tarjeta ficticia sin datos personales se colocan en un bolsillo pequeño. | «Sumá una toalla si el lugar la requiere y el medio de acceso si corresponde.» | 3 · ACCESO Y EXTRAS |
+| 3,5–8 s | Una mano escribe una lista breve en una tarjeta neutra y la deja junto al bolso; sin datos personales. | «Prepará el bolso con una lista corta.» | UNA LISTA CORTA |
+| 8–13 s | Se coloca una muda de ropa doblada y el calzado que se usará, sin marcas visibles. | «Revisá la ropa y el calzado que vas a usar.» | 1 · ROPA Y CALZADO |
+| 13–18 s | Se agrega una toalla doblada y, si corresponde, un candado genérico y una tarjeta ficticia sin datos personales. | «Sumá una toalla si el lugar la requiere y el medio de acceso si corresponde.» | 2 · ELEMENTOS SEGÚN EL LUGAR |
 | 18–23 s | Mano consulta una hoja genérica titulada “Reglas del gimnasio”; no mostrar una web ni datos reales. | «Consultá las reglas del gimnasio antes de agregar cosas.» | 4 · REVISÁ LAS REGLAS |
 | 23–27 s | Los objetos pequeños se agrupan en un estuche o bolsillo interior. | «Dejá los objetos pequeños juntos en un bolsillo.» | TODO EN SU LUGAR |
 | 27–30 s | Se cierra el bolso y queda al lado de una lista breve. | «Antes de salir, hacé un repaso rápido. Guardá esta lista.» | REPASO RÁPIDO · GUARDÁ LA LISTA |
