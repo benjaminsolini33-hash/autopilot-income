@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:03,500
+¿Una receta dice que rinde
+cuatro porciones?
+
+2
+00:00:03,500 --> 00:00:08,000
+Eso indica cuántas porciones
+calcula quien la escribió,
+
+3
+00:00:08,000 --> 00:00:12,500
+no cuánto necesita comer
+cada persona.
+
+4
+00:00:12,500 --> 00:00:17,000
+Fijate si aclara el tamaño
+o el peso de cada una.
+
+5
+00:00:17,000 --> 00:00:21,000
+Si no lo especifica,
+no inventes una medida.
+
+6
+00:00:21,000 --> 00:00:26,000
+Si cocinás para más o menos personas,
+revisá cantidades y recipiente:
+los tiempos pueden cambiar.
+
+7
+00:00:26,000 --> 00:00:30,000
+Guardá este tip
+para la próxima receta.
