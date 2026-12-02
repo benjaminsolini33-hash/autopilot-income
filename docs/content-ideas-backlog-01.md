@@ -16,12 +16,14 @@
 | Desarrollada | «Antes de elegir una botella para entrenar, mirá más que el diseño.» | Accesorios y organización | Revisar cierre, apertura, limpieza, indicaciones del fabricante, transporte y capacidad práctica | No recomendar marcas, materiales específicos ni cantidades de hidratación |
 | Media | «¿Qué conviene dejar preparado en el bolso del gym?» | Organización | Lista flexible según actividad y reglas del lugar: ropa, calzado, toalla si corresponde, acceso y objetos pequeños | No imponer una lista universal ni mostrar datos personales |
 | Media | «¿Cómo elegir una receta según el tiempo que tenés?» | Organización de comidas | Separar preparación activa, cocción y espera | No prometer resultados nutricionales |
-| Media | «¿Qué significa porción en una receta?» | Lectura de recetas | Distinguir rendimiento total y porciones declaradas | No confundir porción con necesidad individual |
+| Desarrollada | «¿Qué significa porción en una receta?» | Lectura de recetas | Distinguir rendimiento declarado y tamaño por porción cuando esté informado | No confundir rendimiento con necesidad individual ni inventar tamaños |
 | Media | «¿Cómo guardar recetas para encontrarlas después?» | Organización | Etiquetas por ingrediente, tiempo y utensilios | No hacer claims nutricionales |
 | Baja | «¿Qué llevar anotado a una consulta con un entrenador?» | Educación | Objetivo, experiencia, preferencias y dudas | No solicitar datos médicos sensibles |
 | Baja | «¿Qué revisar en una rutina antes de empezar?» | Criterio | Nivel, técnica, adaptaciones, descanso y equipo | No sustituir evaluación profesional |
 
 ## Ideas desarrolladas
+
+- «¿Qué significa porción en una receta?» se desarrolló como piloto 29. Explica el rendimiento declarado, invita a revisar el tamaño o peso si está informado y evita convertirlo en una recomendación individual.
 
 - «Qué conviene dejar preparado en el bolso del gym» se desarrolló como piloto 28. Es una lista flexible según actividad y reglas del lugar; no repite el checklist de botella del piloto 27.
 
