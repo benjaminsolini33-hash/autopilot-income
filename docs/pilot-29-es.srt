@@ -1,0 +1,34 @@
+1
+00:00:00,000 --> 00:00:03,800
+¿Una receta dice que rinde
+cuatro porciones?
+
+2
+00:00:03,800 --> 00:00:08,500
+Eso describe el rendimiento
+que calcula quien la escribió;
+
+3
+00:00:08,500 --> 00:00:13,000
+no indica cuánto necesita comer
+cada persona.
+
+4
+00:00:13,000 --> 00:00:18,500
+Buscá si aclara el tamaño
+o el peso de cada porción.
+
+5
+00:00:18,500 --> 00:00:22,000
+Si no aparece,
+no lo supongas.
+
+6
+00:00:22,000 --> 00:00:27,500
+Si cambiás la cantidad de comensales,
+revisá cantidades y recipiente:
+el tiempo de cocción también puede variar.
+
+7
+00:00:27,500 --> 00:00:30,000
+Guardá este tip.
