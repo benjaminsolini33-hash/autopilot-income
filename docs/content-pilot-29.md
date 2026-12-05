@@ -24,12 +24,12 @@ Explicar que el número de porciones es el rendimiento que declara la receta y n
 | 8–12,5 s | La cámara pasa de los cuatro recipientes a la nota de la receta, sin mostrar personas ni cuerpos. | «…no cuánto necesita comer cada persona.» | NO DEFINE LA NECESIDAD INDIVIDUAL |
 | 12,5–17 s | Una mano resalta el campo ficticio «tamaño por porción» en una ficha de receta. | «Fijate si aclara el tamaño o el peso de cada una.» | 2 · BUSCÁ EL TAMAÑO |
 | 17–21 s | Se muestra una ficha donde ese campo está vacío; la mano deja el espacio sin completarlo. | «Si no lo especifica, no inventes una medida.» | SI NO ESTÁ, NO LO SUPONGAS |
-| 21–26 s | La mano cambia una lista ficticia de cuatro a seis comensales y revisa el tamaño del recipiente junto a un temporizador apagado. | «Si cocinás para más o menos personas, revisá las cantidades y el recipiente: los tiempos pueden cambiar.» | 3 · REVISÁ CANTIDADES Y RECIPIENTE |
+| 21–26 s | La mano cambia una lista ficticia de cuatro a seis comensales y revisa el tamaño del recipiente junto a un temporizador apagado. | «Si cambiás la cantidad de comensales, revisá cantidades y recipiente: el tiempo de cocción también puede variar.» | 3 · REVISÁ CANTIDADES Y RECIPIENTE |
 | 26–30 s | La receta se guarda en una carpeta o lista del celular, sin datos personales. | «Guardá este tip para la próxima receta.» | GUARDALO PARA DESPUÉS |
 
 ## Voz en off completa
 
-«¿Una receta dice que rinde cuatro porciones? Eso indica cuántas porciones calcula quien la escribió, no cuánto necesita comer cada persona. Fijate si aclara el tamaño o el peso de cada una. Si no lo especifica, no inventes una medida. Si cocinás para más o menos personas, revisá las cantidades y el recipiente: los tiempos pueden cambiar. Guardá este tip para la próxima receta.»
+«¿Una receta dice que rinde cuatro porciones? Eso describe el rendimiento que calcula quien la escribió; no indica cuánto necesita comer cada persona. Buscá si aclara el tamaño o el peso de cada porción. Si no aparece, no lo supongas. Si cambiás la cantidad de comensales, revisá cantidades y recipiente: el tiempo de cocción también puede variar. Guardá este tip.»
 
 **Dirección de voz:** español rioplatense natural, claro y didáctico. Ritmo conversacional de aproximadamente 125–135 palabras por minuto. No acelerar artificialmente para alcanzar 30 segundos; si la toma se extiende, simplificar pausas y ajustar el montaje.
 
