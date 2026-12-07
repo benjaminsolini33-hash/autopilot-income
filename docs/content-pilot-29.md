@@ -20,7 +20,7 @@ Explicar que el número de porciones es el rendimiento que declara la receta y n
 | Tiempo | Visual faceless con acción continua | Voz en off | Texto en pantalla |
 |---|---|---|---|
 | 0–3,5 s | Primer plano de una receta ficticia que dice «Rinde: 4 porciones»; una mano señala el dato. | «¿Una receta dice que rinde cuatro porciones?» | ¿4 PORCIONES? |
-| 3,5–8 s | Se colocan cuatro recipientes iguales sobre la mesada, en una secuencia continua. | «Eso indica cuántas porciones calcula quien la escribió…» | 1 · RENDIMIENTO DECLARADO |
+| 3,5–8 s | Se colocan cuatro recipientes iguales sobre la mesada, en una secuencia continua. | «Eso describe el rendimiento que calcula quien la escribió…» | 1 · RENDIMIENTO DECLARADO |
 | 8–12,5 s | La cámara pasa de los cuatro recipientes a la nota de la receta, sin mostrar personas ni cuerpos. | «…no cuánto necesita comer cada persona.» | NO DEFINE LA NECESIDAD INDIVIDUAL |
 | 12,5–17 s | Una mano resalta el campo ficticio «tamaño por porción» en una ficha de receta. | «Fijate si aclara el tamaño o el peso de cada una.» | 2 · BUSCÁ EL TAMAÑO |
 | 17–21 s | Se muestra una ficha donde ese campo está vacío; la mano deja el espacio sin completarlo. | «Si no lo especifica, no inventes una medida.» | SI NO ESTÁ, NO LO SUPONGAS |
